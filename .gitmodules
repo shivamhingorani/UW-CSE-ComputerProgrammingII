@@ -1,0 +1,24 @@
+[submodule "(1) Letter Inventory"]
+	path = (1) Letter Inventory
+	url = git@github.com:shivamhingorani/UW-CSE-ComputerProgrammingII-HW1.git
+[submodule "(2) Guitar Hero"]
+	path = (2) Guitar Hero
+	url = git@github.com:shivamhingorani/UW-CSE-ComputerProgrammingII-HW2.git
+[submodule "(3) Assassin Manager"]
+	path = (3) Assassin Manager
+	url = git@github.com:shivamhingorani/UW-CSE-ComputerProgrammingII-HW3.git
+[submodule "(4) Evil Hangman"]
+	path = (4) Evil Hangman
+	url = git@github.com:shivamhingorani/UW-CSE-ComputerProgrammingII-HW4.git
+[submodule "(5) Grammar Solver"]
+	path = (5) Grammar Solver
+	url = git@github.com:shivamhingorani/UW-CSE-ComputerProgrammingII-HW5.git
+[submodule "(6) Anagram Solver"]
+	path = (6) Anagram Solver
+	url = git@github.com:shivamhingorani/UW-CSE-ComputerProgrammingII-HW6.git
+[submodule "(7) 20 Questions"]
+	path = (7) 20 Questions
+	url = git@github.com:shivamhingorani/UW-CSE-ComputerProgrammingII-HW7.git
+[submodule "(8) Huffman"]
+	path = (8) Huffman
+	url = git@github.com:shivamhingorani/UW-CSE-ComputerProgrammingII-HW8.git
